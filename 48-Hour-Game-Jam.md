@@ -14,5 +14,5 @@ short description.
 short description.
 #### [Title of your game]( http://snap.berkeley.edu)  
 short description.
-#### [Title of your game]( http://snap.berkeley.edu)  
+#### [Unicorn Magic]( https://snap.berkeley.edu/project?username=mollyhross&projectname=unicorn)  
 short description.
