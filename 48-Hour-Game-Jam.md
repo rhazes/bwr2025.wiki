@@ -6,7 +6,7 @@ We had 48 hours to make a simple game. The purpose of the Jam was to knock off t
 short description.
 #### [Title of your game]( http://snap.berkeley.edu)  
 short description.
-#### [Title of your game]( http://snap.berkeley.edu)  
+#### [Flick Robbers]( https://snap.berkeley.edu/snap/snap.html#present:Username=nickymac&ProjectName=flick%20robbers)  
 short description.
 #### [Title of your game]( http://snap.berkeley.edu)  
 short description.
