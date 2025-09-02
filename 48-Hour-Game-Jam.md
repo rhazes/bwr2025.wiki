@@ -13,6 +13,6 @@ short description.
 #### [Title of your game]( http://snap.berkeley.edu)  
 short description.
 #### [Impulse Buying]( https://openprocessing.org/sketch/2710577)  
-short description.
+Don’t lose your paycheck.
 #### [Unicorn Magic]( https://snap.berkeley.edu/project?username=mollyhross&projectname=unicorn)  
 short description.
