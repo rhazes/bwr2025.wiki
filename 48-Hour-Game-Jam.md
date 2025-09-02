@@ -3,6 +3,10 @@ We had 48 hours to make a simple game. The purpose of the Jam was to knock off t
 ## Games
 
 #### [Title of your game]( http://snap.berkeley.edu)  
+short description.
 #### [Title of your game]( http://snap.berkeley.edu)  
+short description.
 #### [Title of your game]( http://snap.berkeley.edu)  
+short description.
 #### [Title of your game]( http://snap.berkeley.edu)  
+short description.
