@@ -1,0 +1,5 @@
+We had 48 hours to make a simple game. The purpose of the Jam was to knock off the summer cobwebs and to possibly seed some ideas for Fahrenheit 451 themed game that we have to make. Click on the links below to play our games!
+
+## Games
+
+[Title of your game]( http://snap.berkeley.edu)
